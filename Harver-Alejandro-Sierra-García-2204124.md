@@ -7,7 +7,6 @@ Harver Alejandro Sierra García, Estudiante de ingeniería de sistemas de la Uni
 ## Enlaces De Interés 
 
 
-##
- Líneas De Contacto
+## Líneas De Contacto
 * 
 * 
