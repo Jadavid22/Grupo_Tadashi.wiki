@@ -8,5 +8,3 @@ Harver Alejandro Sierra García, Estudiante de ingeniería de sistemas de la Uni
 
 
 ## Líneas De Contacto
-* 
-* 
